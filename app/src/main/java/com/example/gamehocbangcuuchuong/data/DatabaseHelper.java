@@ -20,7 +20,7 @@ import java.util.List;
 public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String DATABASE_NAME = "GameHocBangCuuChuong.db";
-    private static final int DATABASE_VERSION = 2;
+    private static final int DATABASE_VERSION = 1;
 
     // --- TÊN BẢNG VÀ CÁC CỘT CHO PLAYER ---
     public static final String TABLE_PLAYER = "players";
